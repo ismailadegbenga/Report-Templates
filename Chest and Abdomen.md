@@ -14,8 +14,9 @@ The spleen and pancreas display normal size and architecture.
 The kidneys and adrenals display normal size, position and density. 
 There is no mass lesion, calculus or pelvicalyceal dilatation in either kidney. 
 The kidneys show normal uptake and excretion of contrast media. The course and outline of the ureters are normal. The urinary bladder is normal. 
-The stomach, small and large bowel are normal. There is no bowel wall thickening or mass.
+The stomach, small and large bowel are normal. There is no bowel wall thickening or mass lesion.  
 There is no ascites or para-aortic lymphadenopathy.
+The uterus is anteverted, normal in size. There is no adnexal mass lesion.  
 There is no evidence of metastasis to the thoracic, lumbar or sacral spine.
 Impression: No evidence of pulmonic, osseous or intra-abdominal malignancy/metastasis
 
